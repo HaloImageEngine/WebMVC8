@@ -1,0 +1,50 @@
+﻿@model IEnumerable<WebMVC8.Models.Categories>
+@{
+    ViewData["Title"] = "Search Categories";
+    var q = ViewContext.HttpContext.Request.Query["q"].ToString();
+}
+
+<h3>Search Categories</h3>
+
+<form asp-action="Search" method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <input name="q"
+               value="@q"
+               class="form-control"
+               placeholder="Search by Category or Description..." />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-primary">Search</button>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Search" class="btn btn-outline-secondary">Clear</a>
+    </div>
+</form>
+
+@if (Model is null)
+{
+    <div class="alert alert-info">Type something and click Search.</div>
+}
+else if (!Model.Any())
+{
+    <div class="alert alert-warning">No results found.</div>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr><th>ID</th><th>Cat</th><th>Desc</th><th>Seq</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var cat in Model)
+            {
+                <tr>
+                    <td>@cat.Id</td>
+                    <td>@cat.Category</td>
+                    <td>@cat.Description</td>
+                    <td>@cat.Sequence</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

@@ -1,0 +1,19 @@
+﻿@model WebMVC8.Models.Questions
+
+<div class="mb-3">
+    <label asp-for="Category" class="form-label"></label>
+    <input asp-for="Category" class="form-control" maxlength="20" />
+    <span asp-validation-for="Category" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Question" class="form-label"></label>
+    <textarea asp-for="Question" class="form-control" rows="4" maxlength="400"></textarea>
+    <span asp-validation-for="Question" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Answer" class="form-label"></label>
+    <textarea asp-for="Answer" class="form-control" rows="8" maxlength="2000"></textarea>
+    <span asp-validation-for="Answer" class="text-danger"></span>
+</div>

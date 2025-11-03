@@ -1,0 +1,63 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/Banner.css" asp-append-version="true" />
+}
+
+<div class="hero">
+    <span class="trainjump-banner" aria-label="TrainJump banner">
+        <span id="tj-T" class="trainjump-letter">T</span>rain
+        <span id="tj-J" class="trainjump-letter">J</span>ump
+        <span class="trainjump-dot">•</span>
+    </span>
+    <div class="cta-row">
+        <a asp-controller="Questions" asp-action="Index" class="btn btn-primary btn-lg">Open Questions</a>
+        <a asp-controller="Questions" asp-action="Create" class="btn btn-outline-primary btn-lg">New Question</a>
+        <a asp-controller="Category" asp-action="Index" class="btn btn-success btn-lg">Categories</a>
+    </div>
+</div>
+
+<div class="hero-sub">
+    <p>
+        Technical interviews are competitive, and AI is reshaping the craft. <strong>TrainJump</strong> helps you stay sharp with
+        curated questions and clear, practical answers—so you can perform with confidence when it counts.
+    </p>
+    <p class="mb-0">
+        Coverage includes modern front-end frameworks, full-stack and database topics, plus core fundamentals:
+        <em>Object-Oriented Programming (OOP)</em>, <em>SOLID principles</em>, and essential <em>design patterns</em>.
+    </p>
+</div>
+
+<div class="cards">
+    <div class="card">
+        <div class="card-body">
+            <h5>Front-End & Frameworks</h5>
+            <div class="muted">Angular, React, Vue, TypeScript, state & data flow, testing, and performance.</div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-body">
+            <h5>Full-Stack & Databases</h5>
+            <div class="muted">APIs, C#/.NET, SQL design & queries, transactions, and scalability patterns.</div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-body">
+            <h5>Foundations that Stand Out</h5>
+            <div class="muted">OOP, SOLID, and design patterns—explained with examples you can use in interviews.</div>
+        </div>
+    </div>
+</div>
+
+<div class="learn-link">
+    Learn about
+    <a href="https://learn.microsoft.com/aspnet/core" target="_blank" rel="noopener">
+        building Web apps with ASP.NET&nbsp;Core
+    </a>.
+</div>
+
+@section Scripts {
+    <script src="~/js/Banner.js" asp-append-version="true"></script>
+}

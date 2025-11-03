@@ -1,0 +1,29 @@
+﻿@model IEnumerable<WebMVC8.Models.Categories>
+@{
+    ViewData["Title"] = "Categories";
+    var q = ViewContext.HttpContext.Request.Query["q"].ToString();
+}
+
+<h3>Categories</h3>
+
+<form asp-action="Search" method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <input name="q"
+               value="@q"
+               class="form-control"
+               placeholder="Search by Category or Description..." />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-primary">
+            Search
+        </button>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Search" class="btn btn-outline-secondary">
+            Go to Search Page
+        </a>
+    </div>
+    <div class="col-auto ms-auto">
+        <a asp-action="Create" class="btn btn-success">New Category</a>
+    </div>
+</form>

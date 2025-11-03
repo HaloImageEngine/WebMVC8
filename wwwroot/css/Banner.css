@@ -1,0 +1,85 @@
+﻿/* wwwroot/css/Banner.css */
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem 3rem;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.hero-sub {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    border: 1px solid #e9ecef;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+    .card .card-body {
+        padding: 1.0rem 1.1rem;
+    }
+
+    .card h5 {
+        margin-bottom: .5rem;
+    }
+
+.muted {
+    color: #6c757d;
+}
+
+/* TrainJump banner */
+.trainjump-banner {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    line-height: 1;
+    padding: .35rem .9rem;
+    border-radius: 0.9rem;
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+    border: 1px solid #e9ecef;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    user-select: none;
+}
+
+.trainjump-letter {
+    display: inline-block;
+    will-change: transform;
+}
+
+.trainjump-dot {
+    display: inline-block;
+    color: #0d6efd;
+}
+
+/* CTA row */
+.cta-row {
+    display: flex;
+    gap: .75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+/* Footer link to docs (keeps default template spirit) */
+.learn-link {
+    text-align: center;
+    margin-top: 1.25rem;
+    font-size: .95rem;
+}
